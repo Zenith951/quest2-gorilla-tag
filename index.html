@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Quest 2 Gorilla Tag Setup Hub</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#151f31;--muted:#a9b6ca;--text:#f4f7fb;--accent:#8b5cf6;--lime:#b7f36b;--line:#2a3850}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#26315a 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:48px 20px 34px;text-align:center}header .tag{display:inline-block;border:1px solid #52627d;border-radius:999px;padding:5px 12px;color:var(--lime);font-size:.82rem}
+h1{font-size:clamp(2rem,7vw,4rem);line-height:1.05;margin:18px auto 12px;max-width:850px}header p{max-width:650px;margin:auto;color:var(--muted)}
+main{max-width:980px;margin:auto;padding:0 16px 55px}.notice{background:#302515;border:1px solid #70552b;padding:14px 16px;border-radius:14px;color:#ffe7b4;margin:18px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.card h2{margin:0 0 8px;font-size:1.18rem}.card p,.muted{color:var(--muted)}.pill{display:inline-block;background:#26354b;color:var(--lime);padding:3px 9px;border-radius:8px;font-size:.8rem;margin-bottom:10px}
+section{margin-top:30px}h2.section{font-size:1.55rem}.steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;margin:12px 0;padding:14px 15px 14px 54px;background:var(--panel);border:1px solid var(--line);border-radius:14px;position:relative}.steps li:before{content:counter(step);position:absolute;left:15px;top:13px;background:var(--accent);width:27px;height:27px;border-radius:50%;display:grid;place-items:center;font-weight:700}
+a{color:#c4b5fd}a:focus,button:focus{outline:3px solid var(--lime);outline-offset:3px}.btn{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:10px 15px;border-radius:10px;font-weight:650;margin:5px 5px 5px 0}.btn.alt{background:#26354b;border:1px solid #52627d}footer{text-align:center;color:var(--muted);padding:25px;border-top:1px solid var(--line);font-size:.9rem}
+.small{font-size:.9rem}.good{color:var(--lime)}code{background:#0c1422;padding:2px 6px;border-radius:5px}
+</style>
+</head>
+<body>
+<header>
+ <span class="tag">META QUEST 2 • STANDALONE • 72 HZ</span>
+ <h1>GORILLA TAG<br><span class="good">SETUP HUB</span></h1>
+ <p>A Quest 2-friendly guide to arm reach, prediction, smooth performance and safer mod research — without needing a PC for the in-headset browsing.</p>
+</header>
+<main>
+ <div class="notice"><strong>Quick reality check:</strong> this is a guide website, not a game patcher. A webpage cannot directly change Gorilla Tag's arm length or prediction. Only use settings or mods made for your exact game version and Quest standalone build.</div>
+ <div class="grid">
+  <article class="card"><span class="pill">ARM REACH</span><h2>Fully extended arms</h2><p>Look for a current Quest standalone arm-length/long-arms option. Check the release notes for Quest 2 support and the exact Gorilla Tag version before installing.</p></article>
+  <article class="card"><span class="pill">PREDICTION</span><h2>Decently high preds</h2><p>Prediction changes how movement is estimated; too much can make motion feel delayed or inaccurate. Increase it gradually only where a supported setting exists.</p></article>
+  <article class="card"><span class="pill">PERFORMANCE</span><h2>72 Hz setup</h2><p>Keep the headset at a stable refresh rate, close background apps, and avoid stacking multiple performance tweaks. Stability is better than chasing a high number.</p></article>
+ </div>
+
+ <section>
+  <h2 class="section">Quest 2 standalone checklist</h2>
+  <ol class="steps">
+   <li><strong>Confirm your build.</strong><br>Check whether the download explicitly says Quest/Android standalone. PCVR-only mods will not work on the headset by themselves.</li>
+   <li><strong>Check compatibility.</strong><br>Match the mod's supported Gorilla Tag version, Quest 2 support, and installation method. Read recent issue reports before installing.</li>
+   <li><strong>Use trusted release pages.</strong><br>Prefer the creator's official GitHub repository and its Releases section. Avoid random APK mirrors, re-uploaded files, and downloads that ask for unrelated permissions.</li>
+   <li><strong>Back up and keep a clean option.</strong><br>Keep your normal game install available and know how to remove the mod. Do not use mods in public lobbies if they violate the game's rules.</li>
+   <li><strong>Test one change at a time.</strong><br>Start with conservative settings, test in a private environment, and revert if tracking, comfort, or performance gets worse.</li>
+  </ol>
+ </section>
+
+ <section>
+  <h2 class="section">Useful official places to start</h2>
+  <div class="card">
+   <p>Use these to verify game rules and find creator-published releases. This page does not host APK files.</p>
+   <a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+   <a class="btn alt" href="https://www.meta.com/quest/" target="_blank" rel="noopener">Meta Quest</a>
+   <a class="btn alt" href="https://www.gorillatagvr.com/" target="_blank" rel="noopener">Gorilla Tag</a>
+   <p class="small muted">Search GitHub for the exact mod name plus “Quest standalone” and check the original developer's release notes. A project being on GitHub does not automatically make it safe or compatible.</p>
+  </div>
+ </section>
+ <section>
+  <h2 class="section">Before you install anything</h2>
+  <div class="card">
+   <p><strong>Don't install a file just because it says “long arms” or “high preds”.</strong> Verify the author, source code/release history where available, permissions, compatibility, and community reports. Never enter your Meta password into a mod site.</p>
+   <p class="small muted">This hub is an independent guide and is not affiliated with Gorilla Tag, Another Axiom, or Meta.</p>
+  </div>
+ </section>
+</main>
+<footer>Made for browsing on Meta Quest 2 • Keep it compatible, stable and safe.</footer>
+</body>
+</html>
